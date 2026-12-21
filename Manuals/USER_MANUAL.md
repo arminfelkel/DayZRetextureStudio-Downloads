@@ -1,5 +1,8 @@
 # DayZ Retexture Studio - Complete User Manual
 
+## Vehicle Collection Wizard (.37 Alpha — experimental Windows feature)
+
+Use **Add to vehicle collection** in Vehicle Paint Studio or import a saved .dzvehicle from the wizard. Open **Vehicle Collection Wizard** from the main menu. Save a separate .dzvehiclecollection file, duplicate variants without replacing earlier items, choose new artwork and inspect chassis, zone and panel HP. Resolve source classes before using the read-only 3D preview and export all variants into one PBO. Export options include screenshots/collage, types (nominal 0), descriptions, dependencies, classnames, project backup, optional source/PNG and CPU performance. Existing masks and settings are retained by design; native and in-game testing is pending.
 
 ## Vehicle export review, mask editing and project saving (.35)
 
@@ -44,7 +47,7 @@ Review and export now resolve the same saved per-item texture assignments, full 
 
 Open **Collection Wizard → 05 Export → Review collection / export preview…**. Select an item from the searchable list. Rotate, pan and zoom the saved 3D model; switch between final export preview, original model, red applied protection mask, UV texture and side-by-side variant comparison. Cyan highlights the selected PAA surface. The inspector lists original, manual mask, automatic mask, disabled mask and warnings; select a row to inspect its full path and applied artwork. Filters and counts reflect only items already reviewed in this session; models load on demand. The review is read-only by default. Enable explicit slot edits only when you intend to change a saved choice, confirm the change, then save the project. The existing masks, adjustments and export engine are not migrated or modified by browsing. The view uses pre-PAA rendering and is not proof of in-game lighting or export validity; unresolved mappings are flagged. Export Mod still runs the existing verification.
 
-**Version 0.9.9.9.35 Alpha | 21 December 2026**
+**Version 0.9.9.9.37 Alpha | 21 December 2026**
 
 For DayZ mod makers, retexture artists, server operators and maintainers of equipment collections. Covers the Bazzite/Linux source build and Windows x64 installer-free package. The editor includes no DayZ or Workshop assets. Use only assets you have permission to modify and distribute.
 
@@ -347,4 +350,4 @@ The original mockup's functional layout is substantially implemented: adaptive c
 
 **Windows 10/11 x64:** Check the [official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) page for the portable ZIP when a public build becomes available. Extract the entire ZIP to a writable local folder and launch `Run-DayZRetextureStudio.cmd`. Keep the EXE, DLLs, plugins, embedded Python and `odol_helper` together. No separate installation is intended. Verify the download and back up projects before testing.
 
-Revision: 21 December 2026 — Windows distribution documentation, 0.9.9.9.35 Alpha.
+Revision: 21 December 2026 — Windows distribution documentation, 0.9.9.9.37 Alpha.

@@ -19,7 +19,7 @@
 
 [Documentation index — all six languages](../README.md)
 
-**Windows package status:** Public package pending. The 0.9.9.9.35 Alpha documentation describes the intended Windows portable bundle; hardware and in-game smoke testing remain necessary.
+**Windows package status:** 0.9.9.9.37 Alpha Windows portable; hardware and in-game smoke testing remain necessary.
 
 **Large collections:** there is no fixed project size or model count cutoff. Projects use a single self-contained binary container, with raw deduplicated PNGs and compact metadata. Older JSON projects open and are preserved as a .legacy.dzcollection backup on first save. Earlier Studio versions cannot read the new binary file. Opening and saving large projects requires adequate free disk space for a temporary cache and atomic save; migrating a legacy JSON file also needs enough memory for its existing JSON representation.
 
@@ -125,3 +125,6 @@ Open **Protection → Edit component protection mask…** and choose **Advanced 
 **Mouse navigation (.18):** Left-click starts a selection; Shift-click adds more surfaces to the same cyan preview. Left-drag (with or without Shift) rotates; right-drag pans; wheel zooms. Change angle or selection mode to recalculate all picks. Turn off isolation to pick hidden areas. Apply selection once for the combined region, then Save and apply. Classic tools are unchanged.
 
 **Enhanced 3D detail (.18):** The Advanced editor starts with Enhanced surface detail: original colour, available normal and ambient maps, lifted shadows and translucent masking. Neutral geometry lighting and Original texture remain selectable. Wheel zoom targets the cursor (up to 12×), Fit model resets it; Show triangle edges reveals true polygon boundaries. Fine surface stops at angle limits and UV seams; Single triangle selects exact faces, including Shift-click additions. For bolts, seams or grooves baked into texture or normal maps, use Brush / eraser on the close-up 3D model or UV tab. Maps, mesh and export are unchanged. **Save project** is available next to Open project, directly in Menu, and via Ctrl+S; an existing project is saved to its current path, a new project asks for a filename, and pending verified item edits are saved first.
+
+## Vehicle Collection Wizard (experimental)
+Add your vehicle design from Vehicle Paint Studio, or import a saved .dzvehicle project. Open or save a .dzvehiclecollection from the main project menu. Resolve exact vehicle and panel classes, set verified damage values, duplicate variants, inspect the read-only 3D export review, and export the verified collection with the selected documentation and collage options. Original projects and existing masks are not rewritten by import. Test with a backup. TIFF images are not supported by this Windows package; convert them to PNG before importing.

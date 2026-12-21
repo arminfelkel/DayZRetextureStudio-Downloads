@@ -1,5 +1,8 @@
 # DayZ Retexture Studio — Manual de usuario
 
+## Asistente de colecciones de vehículos (.37 Alpha — función experimental de Windows)
+
+Añada vehículos desde Vehicle Paint Studio o importe un archivo .dzvehicle. Las colecciones .dzvehiclecollection conservan máscaras y ajustes, permiten duplicar variantes, configurar la salud del chasis, zonas y piezas, revisar el modelo 3D y exportar un PBO común. Opciones: capturas, collages, types.xml (nominal 0), descripciones, clases, dependencias, copia de seguridad, fuente/PNG y perfil CPU. Pendientes la compilación nativa y las pruebas en el juego.
 
 ## Revisión de exportación de vehículos, máscaras y guardado (.35)
 
@@ -43,7 +46,7 @@ La revisión y la exportación usan las mismas asignaciones por objeto, rutas PA
 
 Abra **Collection Wizard → 05 Export → Revisar colección / vista previa…**. Seleccione un objeto de la lista con búsqueda. Gire, desplace y amplíe el modelo 3D; alterne entre vista previa de exportación, modelo original, máscara de protección roja, textura UV y comparación de variantes en paralelo. El cian resalta la superficie PAA seleccionada. El inspector muestra original, máscaras manuales, automáticas o desactivadas y advertencias, además de la ruta y el patrón. Los filtros y recuentos solo incluyen objetos revisados en esta sesión; carga bajo demanda. Solo lectura por defecto. Para editar una ranura, habilite los cambios explícitos, confirme y guarde el proyecto. La revisión no modifica ajustes, máscaras ni motor de exportación. La vista es anterior a la codificación PAA y no valida el juego ni la exportación. Se señalan asignaciones dudosas; Export Mod mantiene la verificación existente.
 
-**0.9.9.9.35 Alpha | 21 de diciembre de 2026**
+**0.9.9.9.37 Alpha | 21 de diciembre de 2026**
 
 Este manual cubre los flujos principales. Para los detalles de todos los controles y la compatibilidad histórica, consulta el [manual completo en inglés](USER_MANUAL.md). Usa solo recursos DayZ/Workshop autorizados.
 

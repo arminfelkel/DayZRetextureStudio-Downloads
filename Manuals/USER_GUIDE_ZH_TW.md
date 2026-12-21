@@ -1,5 +1,8 @@
 # DayZ Retexture Studio — 繁體中文快速指南
 
+## 車輛收藏精靈（.37 Alpha — Windows 實驗性功能）
+
+在 Vehicle Paint Studio 選擇 Add to vehicle collection，或匯入 .dzvehicle。獨立的 .dzvehiclecollection 專案可保留遮罩與設定、複製外觀變體、調整車身／損傷區域／可拆卸零件的生命值、檢視 3D 預覽，並將所有變體匯出成一個 PBO。選項包含截圖、拼貼、types.xml（nominal 0）、說明、類別、相依性、專案備份、原始檔／PNG 和 CPU 效能設定。尚待原生編譯與遊戲內測試。
 
 ## 載具匯出檢閱、遮罩與專案儲存 (.35)
 
@@ -43,7 +46,7 @@
 
 開啟 **Collection Wizard → 05 Export → 檢查集合／匯出預覽…**。從可搜尋清單選擇物件，旋轉、平移或縮放 3D 模型；切換最終匯出預覽、原始模型、紅色保護遮罩、UV 紋理及並排變體比較。青色標示所選 PAA 表面。檢查器顯示原始、手動／自動／停用遮罩與警告，以及路徑和圖案。篩選與計數僅反映本次工作階段已檢查的物件；模型按需載入。預設唯讀。只有在需要修改紋理槽時，才啟用明確編輯、確認並儲存專案。瀏覽不修改既有遮罩、設定或匯出引擎。預覽位於 PAA 編碼前，不保證遊戲畫面或匯出成功；不確定的對應會標示警告。Export Mod 仍使用既有驗證。
 
-**0.9.9.9.35 Alpha | 2026 年 12 月 21 日**
+**0.9.9.9.37 Alpha | 2026 年 12 月 21 日**
 
 ## 1. 安裝與語言
 **Windows 10/11 x64：** 公開版本推出後，請從[正式發行頁面](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases)下載可攜式 ZIP。將整個 ZIP 解壓縮至具有寫入權限的本機資料夾，執行 `Run-DayZRetextureStudio.cmd`。請保留 EXE、DLL、外掛、內建 Python 與 `odol_helper` 在一起。測試前請驗證下載並備份專案。

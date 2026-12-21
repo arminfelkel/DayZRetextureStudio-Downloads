@@ -1,5 +1,8 @@
 # DayZ Retexture Studio - Vollständiges Benutzerhandbuch
 
+## Fahrzeug-Kollektionsassistent (.37 Alpha — experimentelle Windows-Funktion)
+
+Über **Add to vehicle collection** im Vehicle Paint Studio oder den Import einer .dzvehicle-Datei gelangen Fahrzeuge in den Assistenten. Separate .dzvehiclecollection-Projekte, unabhängige Varianten, Masken, Lackierung, Chassis-, Zonen- und Anbauteil-HP, 3D-Exportprüfung und ein gemeinsames PBO pro Mod werden unterstützt. Exportoptionen umfassen Bilder/Collagen, types.xml (nominal 0), Beschreibungen, Abhängigkeiten, Klassennamen, Projektsicherung, optionale Quelldateien/PNG und CPU-Profil. Quellklassen prüfen; nativer Build und Spieltest stehen noch aus.
 
 ## Fahrzeug-Exportprüfung, Maskierung und Speichern (.35)
 
@@ -43,7 +46,7 @@ Vorschau und Export verwenden dieselben gespeicherten Einzeltextur-Zuordnungen, 
 
 Öffne **Collection Wizard → 05 Export → Kollektion / Exportvorschau prüfen…**. Wähle ein Objekt aus der durchsuchbaren Liste. Drehe, verschiebe und zoome das gespeicherte 3D-Modell; wechsle zwischen Exportvorschau, Originalmodell, roter Schutzmaske, UV-Textur und Variantenvergleich. Cyan markiert die gewählte PAA-Fläche. Der Inspektor zeigt Original, manuelle/automatische/deaktivierte Masken und Warnungen sowie Pfad und Muster. Filter und Zähler beziehen sich nur auf in dieser Sitzung geprüfte Objekte; Modelle werden bei Bedarf geladen. Die Prüfung ist standardmäßig schreibgeschützt. Nur für beabsichtigte Änderungen die Slot-Bearbeitung freigeben, bestätigen und Projekt speichern. Bestehende Masken, Einstellungen und Exportlogik bleiben beim Prüfen unverändert. Die Vorschau vor PAA-Kodierung ist keine Spiel- oder Exportvalidierung; unklare Zuordnungen werden markiert. Export Mod prüft wie bisher.
 
-**Version 0.9.9.9.35 Alpha | 21. Dezember 2026**
+**Version 0.9.9.9.37 Alpha | 21. Dezember 2026**
 
 Für DayZ-Modder, Texturdesigner, Serverbetreiber und Entwickler umfangreicher Ausrüstungskollektionen. Beschreibt das installationsfreie Windows-x64-Paket. Die Anwendung enthält keine DayZ- oder Workshop-Assets. Nur Dateien bearbeiten und weitergeben, für die eine entsprechende Erlaubnis besteht.
 

@@ -1,5 +1,8 @@
 # DayZ Retexture Studio — Guide de démarrage
 
+## Assistant de collection de véhicules (.37 Alpha — fonction Windows expérimentale)
+
+Ajoutez un véhicule depuis Vehicle Paint Studio ou importez un fichier .dzvehicle. Les collections .dzvehiclecollection conservent masques et réglages, permettent de dupliquer les variantes, de régler les points de vie du châssis, des zones et des pièces, puis de vérifier le modèle 3D et d’exporter un PBO commun. Options : captures, collages, types.xml (nominal 0), descriptions, classes, dépendances, sauvegarde, source/PNG et profil CPU. La compilation native et le test en jeu restent à faire.
 
 ## Contrôle d’export véhicule, masques et enregistrement (.35)
 
@@ -43,7 +46,7 @@ La revue et l’export utilisent les mêmes affectations par objet, chemins PAA 
 
 Ouvrez **Collection Wizard → 05 Export → Vérifier la collection / aperçu export…**. Sélectionnez un objet dans la liste filtrable. Faites pivoter, déplacer et zoomer le modèle 3D ; choisissez l’aperçu avant export, le modèle original, le masque de protection rouge, la texture UV ou la comparaison de variantes côte à côte. Le cyan indique la surface PAA sélectionnée. L’inspecteur affiche l’original, les masques manuels, automatiques ou désactivés et les avertissements, ainsi que le chemin et le motif. Les filtres et compteurs concernent uniquement les objets vérifiés dans cette session ; chargement à la demande. Lecture seule par défaut. Pour modifier un slot, activez explicitement la modification, confirmez puis enregistrez le projet. La consultation ne modifie ni masques, ni réglages, ni moteur d’export. L’aperçu précède l’encodage PAA ; il ne valide pas le rendu en jeu ni l’export. Les correspondances incertaines sont signalées ; Export Mod conserve sa validation.
 
-**0.9.9.9.35 Alpha | 21 décembre 2026**
+**0.9.9.9.37 Alpha | 21 décembre 2026**
 
 ## 1. Installation et langue
 **Windows 10/11 x64 :** Dès qu’une version publique est disponible, téléchargez le ZIP portable depuis les [versions officielles](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases). Décompressez le ZIP entier dans un dossier local accessible en écriture, puis lancez `Run-DayZRetextureStudio.cmd`. Conservez ensemble EXE, DLL, plugins, Python intégré et `odol_helper`. Vérifiez le téléchargement et sauvegardez vos projets avant les tests.
