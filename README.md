@@ -4,9 +4,16 @@ DayZ Retexture Studio is a standalone tool for creating and reviewing custom tex
 
 ## Windows downloads
 
-**Windows x64 portable alpha:** [Download and release notes](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases/tag/v0.9.9.9.37-alpha). Extract the whole ZIP and start the bundled launcher.
+**Windows x64 portable alpha:** [Download and release notes](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases/tag/v0.9.9.9.40-alpha). Extract the whole ZIP and start the bundled launcher.
 
 [View official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) · [Windows installation guide](Manuals/WINDOWS_USER_GUIDE.md)
+
+## Improvements in .40
+
+- More reliable selective export of multi-texture models, preserving original unedited surfaces.
+- Shared, verified texture mappings in collection review, collage generation, and export.
+- Faster collage generation without reducing exported texture resolution.
+- Project data, existing item settings, variants and masks retained.
 
 ## What the studio offers
 
@@ -19,7 +26,7 @@ DayZ Retexture Studio is a standalone tool for creating and reviewing custom tex
 
 ## Manuals
 
-The manuals cover the established workflows and the experimental vehicle collection workflow introduced in .36 and included in .37. Interface labels and some diagnostics may remain in English.
+The manuals cover the current .40 release, including the experimental vehicle collection workflow. Interface labels and some diagnostics may remain in English.
 
 | Language | Quick guide | Full manual |
 |---|---|---|

@@ -1,6 +1,6 @@
-# Third-party runtime source information — 0.9.9.9.37 Windows Alpha
+# Third-party runtime source information — 0.9.9.9.40 Windows Alpha
 
-The corresponding third-party library sources are offered as separate release assets. The normal portable ZIP contains the runtime, launcher, manuals, and license notices; no source download is needed to run the Studio. It does not contain DayZ Retexture Studio's proprietary C++ sources. The Windows binary uses dynamically linked Qt and other runtime libraries. The separate ODOL helper contains source and notices already included in the app bundle.
+The corresponding third-party library sources for these exact runtime versions are available as separate assets on the .37 release. They are intentionally reused rather than duplicated for .40. The normal portable ZIP contains the runtime, launcher, manuals, and license notices; no source download is needed to run the Studio. It does not contain DayZ Retexture Studio's proprietary C++ sources. The Windows binary uses dynamically linked Qt and other runtime libraries. The separate ODOL helper contains source and notices already included in the app bundle.
 
 ## Source recipes and corresponding source
 
@@ -23,7 +23,7 @@ The relevant runtime DLLs and Qt plugins are ordinary replaceable files next to 
 
 ## Downloads
 
-See the [release assets](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases/tag/v0.9.9.9.37-alpha):
+See the [corresponding source release assets](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases/tag/v0.9.9.9.37-alpha):
 
 - `ThirdParty-QtBase-6.12.1-3-Source.zip`
 - `ThirdParty-GCC-16.2.0-7-Source.zip`

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.9.9.40 Alpha — Windows portable
+
+- Verified named surface recovery for duplicate and missing texture slots.
+- Selective export, shared review/export/collage mapping and more reliable preservation of original unedited surfaces.
+- Faster large-collection collage generation from .39.
+- No project migration or PAA encoding changes in .40.
+- Unsigned alpha; back up your projects and validate in DayZ.
+
 ## 0.9.9.9.37 Alpha — Windows portable
 
 - Includes the experimental vehicle collection workflow from .36, with independent variants, verified health settings, 3D review and export options.
