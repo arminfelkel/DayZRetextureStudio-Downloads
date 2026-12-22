@@ -1,5 +1,9 @@
 # DayZ Retexture Studio - Benutzerleitfaden
 
+**.40 — Gezielte Korrektur benannter Texturflächen:** Die zwei in .39 noch ausgeschlossenen Modelle können anhand der exakt verifizierten Quellklasse und Geometrie wiederhergestellt werden. Doppelte Texturpfade werden nach den benannten Flächen getrennt; unveränderte Originaleinträge bleiben erhalten. Eine fehlende Körperfläche wird nur bei ausgewählter Textur ergänzt. Vorschau, Export und Collage verwenden dieselbe UV-Zuordnung. Projekte, Masken und PAA-Kodierung bleiben unverändert; im Spiel testen.
+
+**.39 — Texturzuordnung und schnellere Collagen:** Eindeutige Haupttexturen in gemeinsamen Modellordnern und nachgewiesene UV-Zuordnungen werden beim Prüfen und Exportieren wiederhergestellt. Gespeicherte Masken, Einstellungen und Projekte bleiben unverändert. Widersprüchliche Selektionen werden weiterhin gesperrt und genauer gemeldet. Collagen verwenden den Exportindex, begrenzte Zwischenspeicher und passende Vorschauauflösungen; die exportierten PAA-Dateien bleiben in voller Auflösung.
+
 ## Fahrzeug-Kollektionsassistent (.37 Alpha — experimentelle Windows-Funktion)
 
 Über **Add to vehicle collection** im Vehicle Paint Studio oder den Import einer .dzvehicle-Datei gelangen Fahrzeuge in den Assistenten. Separate .dzvehiclecollection-Projekte, unabhängige Varianten, Masken, Lackierung, Chassis-, Zonen- und Anbauteil-HP, 3D-Exportprüfung und ein gemeinsames PBO pro Mod werden unterstützt. Exportoptionen umfassen Bilder/Collagen, types.xml (nominal 0), Beschreibungen, Abhängigkeiten, Klassennamen, Projektsicherung, optionale Quelldateien/PNG und CPU-Profil. Quellklassen prüfen; nativer Build und Spieltest stehen noch aus.
@@ -46,7 +50,7 @@ Vorschau und Export verwenden dieselben gespeicherten Einzeltextur-Zuordnungen, 
 
 Öffne **Collection Wizard → 05 Export → Kollektion / Exportvorschau prüfen…**. Wähle ein Objekt aus der durchsuchbaren Liste. Drehe, verschiebe und zoome das gespeicherte 3D-Modell; wechsle zwischen Exportvorschau, Originalmodell, roter Schutzmaske, UV-Textur und Variantenvergleich. Cyan markiert die gewählte PAA-Fläche. Der Inspektor zeigt Original, manuelle/automatische/deaktivierte Masken und Warnungen sowie Pfad und Muster. Filter und Zähler beziehen sich nur auf in dieser Sitzung geprüfte Objekte; Modelle werden bei Bedarf geladen. Die Prüfung ist standardmäßig schreibgeschützt. Nur für beabsichtigte Änderungen die Slot-Bearbeitung freigeben, bestätigen und Projekt speichern. Bestehende Masken, Einstellungen und Exportlogik bleiben beim Prüfen unverändert. Die Vorschau vor PAA-Kodierung ist keine Spiel- oder Exportvalidierung; unklare Zuordnungen werden markiert. Export Mod prüft wie bisher.
 
-**Version 0.9.9.9.37 Alpha | 21. Dezember 2026**
+**Version 0.9.9.9.40 Alpha | 23. Dezember 2026**
 
 Kurzanleitung für eine Ausrüstungs-Retextur und einen kleinen Test-Mod unter Windows. Alle Regler und ausführliche Fehlerbehebung stehen im Benutzerhandbuch.
 
@@ -56,7 +60,7 @@ Kurzanleitung für eine Ausrüstungs-Retextur und einen kleinen Test-Mod unter W
 
 ## 1. Installieren und starten
 
-**Windows 10/11 x64:** Sobald ein öffentliches Paket bereitsteht, laden Sie die portable ZIP-Datei unter [Releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) herunter. Entpacken Sie die gesamte ZIP-Datei in einen beschreibbaren lokalen Ordner und starten Sie `Run-DayZRetextureStudio.cmd`. EXE, DLLs, Plugins, eingebettetes Python und `odol_helper` zusammenlassen. Prüfen Sie den Download und sichern Sie Ihre Projekte vor dem Test.
+**Windows 10/11 x64:** Laden Sie die portable ZIP-Datei unter [Releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) herunter. Entpacken Sie die gesamte ZIP-Datei in einen beschreibbaren lokalen Ordner und starten Sie `Run-DayZRetextureStudio.cmd`. EXE, DLLs, Plugins, eingebettetes Python und `odol_helper` zusammenlassen. Prüfen Sie den Download und sichern Sie Ihre Projekte vor dem Test.
 
 ## 2. Scannen und Kompatibilität prüfen
 

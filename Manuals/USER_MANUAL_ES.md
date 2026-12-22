@@ -1,5 +1,9 @@
 # DayZ Retexture Studio — Manual de usuario
 
+**.40 — Corrección específica de selecciones nombradas:** los dos modelos excluidos en .39 pueden recuperarse tras verificar la clase de origen y la geometría. Las referencias duplicadas se separan por superficie y se conservan las texturas no modificadas. Solo se añade una selección ausente cuando se exporta su textura. Vista previa, exportación y collage comparten el mapeo UV. Proyectos, máscaras y codificación PAA sin cambios; comprobar en el juego.
+
+**.39 — Recuperación de asignaciones y collages más rápidos:** se recuperan las texturas principales de carpetas de modelos compartidas y las correspondencias UV verificadas sin modificar el proyecto. Se conservan las máscaras y los ajustes. Las selecciones conflictivas siguen bloqueadas y se detallan en el informe. Los collages reutilizan índices y cachés limitadas; los PAA mantienen su resolución completa.
+
 ## Asistente de colecciones de vehículos (.37 Alpha — función experimental de Windows)
 
 Añada vehículos desde Vehicle Paint Studio o importe un archivo .dzvehicle. Las colecciones .dzvehiclecollection conservan máscaras y ajustes, permiten duplicar variantes, configurar la salud del chasis, zonas y piezas, revisar el modelo 3D y exportar un PBO común. Opciones: capturas, collages, types.xml (nominal 0), descripciones, clases, dependencias, copia de seguridad, fuente/PNG y perfil CPU. Pendientes la compilación nativa y las pruebas en el juego.
@@ -46,12 +50,12 @@ La revisión y la exportación usan las mismas asignaciones por objeto, rutas PA
 
 Abra **Collection Wizard → 05 Export → Revisar colección / vista previa…**. Seleccione un objeto de la lista con búsqueda. Gire, desplace y amplíe el modelo 3D; alterne entre vista previa de exportación, modelo original, máscara de protección roja, textura UV y comparación de variantes en paralelo. El cian resalta la superficie PAA seleccionada. El inspector muestra original, máscaras manuales, automáticas o desactivadas y advertencias, además de la ruta y el patrón. Los filtros y recuentos solo incluyen objetos revisados en esta sesión; carga bajo demanda. Solo lectura por defecto. Para editar una ranura, habilite los cambios explícitos, confirme y guarde el proyecto. La revisión no modifica ajustes, máscaras ni motor de exportación. La vista es anterior a la codificación PAA y no valida el juego ni la exportación. Se señalan asignaciones dudosas; Export Mod mantiene la verificación existente.
 
-**0.9.9.9.37 Alpha | 21 de diciembre de 2026**
+**0.9.9.9.40 Alpha | 23 de diciembre de 2026**
 
 Este manual cubre los flujos principales. Para los detalles de todos los controles y la compatibilidad histórica, consulta el [manual completo en inglés](USER_MANUAL.md). Usa solo recursos DayZ/Workshop autorizados.
 
 ## 1. Instalación e idiomas
-**Windows 10/11 x64:** Cuando haya una versión pública disponible, descarga el ZIP portátil desde las [versiones oficiales](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases). Extrae todo el ZIP en una carpeta local con permiso de escritura y ejecuta `Run-DayZRetextureStudio.cmd`. Conserva juntos EXE, DLL, plugins, Python integrado y `odol_helper`. Comprueba la descarga y haz una copia de seguridad de tus proyectos antes de probar.
+**Windows 10/11 x64:** Descarga el ZIP portátil desde las [versiones oficiales](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases). Extrae todo el ZIP en una carpeta local con permiso de escritura y ejecuta `Run-DayZRetextureStudio.cmd`. Conserva juntos EXE, DLL, plugins, Python integrado y `odol_helper`. Comprueba la descarga y haz una copia de seguridad de tus proyectos antes de probar.
 Ajustes / Idioma ofrece inglés, alemán, francés, español, ruso y chino tradicional. La elección se guarda. No se traducen identificadores, archivos ni valores del proyecto. Los mensajes no catalogados pueden seguir en inglés.
 
 ## 2. Biblioteca y auditoría

@@ -1,5 +1,7 @@
 # DayZ Retexture Studio — Windows User Guide
 
+**.40 — improved texture-slot verification:** Review, collage and export share the same validated mappings; existing project content, masks and settings are retained. See the [complete manual](USER_MANUAL.md).
+
 **Vehicle Paint Studio:** See the [complete user manual](USER_MANUAL.md) for current vehicle painting and preview workflows.
 
 **Per-texture export (.23):** In Collection Wizard → 05 Export → Preview / edit items in set, select a model and its original PAA. Slots with assigned UV masks are marked and preferred. Choose Automatic / saved settings, Retexture this texture or Keep original texture. Keep other unassigned slots original retains the other unassigned surfaces without replacing their saved edited slots, source settings or masks. Save project. Automatic mode retains unassigned, unconfigured references only if the exported class independently verifies its original array; ambiguous or explicitly edited unresolved slots still block export. Existing projects default to Automatic; no masks or settings are migrated or deleted. With larger performance profiles, the total export cache is shared among decoded sources, automatic masks, source analysis and identical final PAA encoding. The report distinguishes stages (configuration, decode, masks, rendering, encoding, writes, PBO, photography, backup).
@@ -19,7 +21,7 @@
 
 [Documentation index — all six languages](../README.md)
 
-**Windows package status:** 0.9.9.9.37 Alpha Windows portable; hardware and in-game smoke testing remain necessary.
+**Windows package status:** 0.9.9.9.40 Alpha Windows portable; hardware and in-game smoke testing remain necessary.
 
 **Large collections:** there is no fixed project size or model count cutoff. Projects use a single self-contained binary container, with raw deduplicated PNGs and compact metadata. Older JSON projects open and are preserved as a .legacy.dzcollection backup on first save. Earlier Studio versions cannot read the new binary file. Opening and saving large projects requires adequate free disk space for a temporary cache and atomic save; migrating a legacy JSON file also needs enough memory for its existing JSON representation.
 
@@ -41,7 +43,7 @@
 
 ## Installation
 
-1. Download the portable ZIP from [official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) when a build is available.
+1. Download the portable ZIP from [official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) .
 2. Extract the entire portable ZIP to a writable local folder.
 3. Keep all bundled runtime folders and DLLs with the executable.
 4. Run `Run-DayZRetextureStudio.cmd`. Windows SmartScreen warnings may appear for an unsigned alpha; do not bypass warnings unless you trust the source and build.

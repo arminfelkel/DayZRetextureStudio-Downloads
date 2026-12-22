@@ -1,5 +1,11 @@
 # DayZ Retexture Studio - User Guide
 
+**.40 — targeted named-slot recovery:** the two models still excluded by .39 now have a source-class/geometry-verified repair path. Separate duplicate texture references by their complete named surfaces, preserve inherited unedited texture entries, and expose the verified missing body section only when its texture is selected. Review, export and photography use the same physical UV mapping. Existing collection records and PAA encoding remain unchanged; check the exported models in DayZ.
+
+**.39 export recovery and collage performance:** the read-only review and exporter recover the exact shared-folder body map and verified one-to-one source-class UV aliases. Existing stored masks, slot presets, settings and explicit slot choices are not migrated. Known conflicting selections still block export with physical texture diagnostics and verified alternate source classes, if available. Collages reuse the export model/configuration index, cache preview images and render smaller tiles for large collections; full-resolution PAA exports are unchanged.
+
+**.38 selective export:** saved texture assignments and individually authored numbered masks are recovered without rewriting projects. Review and export both check the named surface mapping before recolouring. Known conflicting mappings are blocked; unavailable selection geometry is explicitly unverified. The export report lists original and replacement paths by configuration index.
+
 ## Vehicle Collection Wizard (.37 Alpha — experimental Windows feature)
 
 Use **Add to vehicle collection** in Vehicle Paint Studio or import a saved .dzvehicle from the wizard. Open **Vehicle Collection Wizard** from the main menu. Save a separate .dzvehiclecollection file, duplicate variants without replacing earlier items, choose new artwork and inspect chassis, zone and panel HP. Resolve source classes before using the read-only 3D preview and export all variants into one PBO. Export options include screenshots/collage, types (nominal 0), descriptions, dependencies, classnames, project backup, optional source/PNG and CPU performance. Existing masks and settings are retained by design; native and in-game testing is pending.
@@ -47,7 +53,7 @@ Review and export now resolve the same saved per-item texture assignments, full 
 
 Open **Collection Wizard → 05 Export → Review collection / export preview…**. Select an item from the searchable list. Rotate, pan and zoom the saved 3D model; switch between final export preview, original model, red applied protection mask, UV texture and side-by-side variant comparison. Cyan highlights the selected PAA surface. The inspector lists original, manual mask, automatic mask, disabled mask and warnings; select a row to inspect its full path and applied artwork. Filters and counts reflect only items already reviewed in this session; models load on demand. The review is read-only by default. Enable explicit slot edits only when you intend to change a saved choice, confirm the change, then save the project. The existing masks, adjustments and export engine are not migrated or modified by browsing. The view uses pre-PAA rendering and is not proof of in-game lighting or export validity; unresolved mappings are flagged. Export Mod still runs the existing verification.
 
-**Version 0.9.9.9.37 Alpha | 21 December 2026**
+**Version 0.9.9.9.40 Alpha | 23 December 2026**
 
 A practical quick start for creating an equipment retexture and exporting a small test mod on Windows. For detailed controls and troubleshooting, read the complete user manual.
 
@@ -57,7 +63,7 @@ A practical quick start for creating an equipment retexture and exporting a smal
 
 ## 1. Install and start
 
-**Windows 10/11 x64:** Check the [official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) page for the portable ZIP when a public build becomes available. Extract the entire ZIP to a writable local folder and launch `Run-DayZRetextureStudio.cmd`. Keep the EXE, DLLs, plugins, embedded Python and `odol_helper` together. No separate installation is intended. Verify the download and back up projects before testing.
+**Windows 10/11 x64:** Check the [official releases](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases) page for the portable ZIP. Extract the entire ZIP to a writable local folder and launch `Run-DayZRetextureStudio.cmd`. Keep the EXE, DLLs, plugins, embedded Python and `odol_helper` together. No separate installation is intended. Verify the download and back up projects before testing.
 
 ## 2. Scan and check compatibility
 
