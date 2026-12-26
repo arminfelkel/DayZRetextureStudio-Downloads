@@ -1,20 +1,24 @@
 # DayZ Suite — Windows downloads
 
-DayZ Suite is an independent community tool with Retexture Studio, Item Configuration Studio and Vehicle Paint Studio. The development repository is private.
+![DayZ Suite](dayz-suite.png)
+
+DayZ Suite is an independent community tool with Retexture Studio, Item Configuration Studio and Vehicle Paint Studio. Its application development repository remains private.
 
 ## Windows downloads
 
 - [Latest published Windows portable release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/latest)
-- [All Windows releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
+- [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
 
-The last published Windows release is .40. The .85 portable build is undergoing CI verification. Older releases have a different interface.
+The last published Windows release is .40. Windows .85 is undergoing CI verification. Older releases have different interfaces.
 
 ## Manuals and user guides
 
-| Language | User guide | Manual |
+Current documentation describes .85. For earlier versions, consult the documentation included in the matching release or repository history.
+
+| Language | Quick guide | User manual |
 |---|---|---|
 | English | [Guide](Manuals/USER_GUIDE.md) | [Manual](Manuals/USER_MANUAL.md) |
-| Deutsch | [Guide](Manuals/USER_GUIDE_DE.md) | [Manual](Manuals/USER_MANUAL_DE.md) |
+| Deutsch | [Anleitung](Manuals/USER_GUIDE_DE.md) | [Handbuch](Manuals/USER_MANUAL_DE.md) |
 | Español | [Guía](Manuals/USER_GUIDE_ES.md) | [Manual](Manuals/USER_MANUAL_ES.md) |
 | Français | [Guide](Manuals/USER_GUIDE_FR.md) | [Manuel](Manuals/USER_MANUAL_FR.md) |
 | Русский | [Руководство](Manuals/USER_GUIDE_RU.md) | [Справочник](Manuals/USER_MANUAL_RU.md) |
