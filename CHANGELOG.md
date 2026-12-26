@@ -1,4 +1,11 @@
-# Changelog
+# DayZ Suite — Changelog
+
+## 0.9.9.9.85 Alpha — rebrand / development documentation
+
+- DayZ Suite now covers Retexture, Item Configuration and Vehicle Paint in one shared workspace.
+- Updated repository name, logo and guides in English, German, Spanish, French, Russian and Traditional Chinese.
+- Current documentation covers the unified collection wizard, export settings, family configuration, guided warning repair and PBO filename aliases.
+- Windows .85 portable is a CI candidate; see Releases for published Windows downloads.
 
 ## 0.9.9.9.40 Alpha — Windows portable
 
@@ -25,3 +32,4 @@
 - Existing equipment collections, masks and export engine remain unchanged by this update.
 
 The candidate was built and tested in CI, but physical Windows/GPU and in-game verification remain required. Public binary distribution is pending review of dependency licenses.
+
