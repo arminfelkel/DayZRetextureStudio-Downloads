@@ -1,120 +1,35 @@
-# DayZ Retexture Studio — Manuel utilisateur
+# DayZ Suite — Guide et manuel utilisateur
+**0.9.9.9.85 Alpha · 26 décembre 2026.** Outil communautaire indépendant. La version Windows .85 nécessite une compilation et vérification distinctes.
 
-**.40 — Correction ciblée des sélections nommées :** les deux modèles encore exclus dans .39 peuvent être récupérés après vérification de la classe source et de la géométrie. Les références dupliquées sont séparées par surface ; les textures non modifiées restent intactes. Une sélection manquante est ajoutée uniquement si sa texture est exportée. Aperçu, export et collage partagent la même correspondance UV. Projets, masques et encodage PAA inchangés ; vérifier en jeu.
+## Démarrage
+- Depuis Home, utilisez Rescan pour détecter DayZ et les mods Workshop installés. Utilisez uniquement les ressources autorisées. Sous Linux/Bazzite, extrayez les sources, ouvrez distrobox dayz-dev et lancez les commandes de compilation ci-dessous.
+- Choisissez Retexture Studio, Item Studio ou Vehicle Studio en haut. La bibliothèque est partagée ; les outils du studio apparaissent dans le panneau droit, flottant ou ancré.
+- Dans Collection Wizard → Mod setup (Configuration du mod), créez ou ouvrez le projet .dzcollection. Renseignez identifiant, nom, auteur, version, préfixe de classes, destination et profil de performance. Enregistrez.
+- Dans Collections, choisissez Retexture, Item configuration ou Vehicles, puis importez une collection ou choisissez un ensemble. Les outils correspondants sont à droite.
+- Export settings (Paramètres d’export) rassemble toutes les options. Dans Review & export (Vérifier et exporter), corrigez les avertissements, confirmez les révisions enregistrées et exportez. Testez en jeu.
 
-**.39 — Attribution des textures et collages accélérés :** les textures principales des dossiers de modèles partagés et les correspondances UV vérifiées sont récupérées en lecture seule. Les masques, réglages et projets existants restent inchangés. Les sélections conflictuelles restent bloquées et sont détaillées dans le rapport. Les collages réutilisent les index et caches bornés de l’export ; les PAA restent en pleine résolution.
+## Retexture Studio
+Choisissez le modèle, sa classe et sa texture d’origine ; importez un motif ou une couleur, ajustez échelle, rotation, opacité et détails. Protégez les fermetures et sangles avec les masques. Dans Collections → Retexture → Tools, dupliquez un ensemble, remplacez le motif dans Set settings puis Add / save variant. Gameplay gère les propriétés prises en charge. Configure in Item Studio relie une apparence à sa classe générée vérifiée.
 
-## Assistant de collection de véhicules (.37 Alpha — fonction Windows expérimentale)
+## Item Studio
+Choisissez l’objet hôte et les objets compatibles. Dans Edit slots → New slot / icon, sélectionnez un article, groupe ou emplacement natif. Les groupes couvrent comprimés, flacons, injecteurs, poches de sang/sérum, bandages. Les classes des mods doivent être détectées et vérifiées ; un emplacement natif accepte les objets déclarant son identifiant. Définissez le nombre, libellé et icône.
+Pour tous les sacs Mountain ou pantalons Cargo, choisissez Entire item family et confirmez les classes concernées. Family settings → Apply all inventory settings to family couvre les variantes originales et retexturées vérifiées. Vérifiez tailles, capacité et icônes. Fill missing icons propose uniquement des icônes installées et préserve les icônes explicites.
 
-Ajoutez un véhicule depuis Vehicle Paint Studio ou importez un fichier .dzvehicle. Les collections .dzvehiclecollection conservent masques et réglages, permettent de dupliquer les variantes, de régler les points de vie du châssis, des zones et des pièces, puis de vérifier le modèle 3D et d’exporter un PBO commun. Options : captures, collages, types.xml (nominal 0), descriptions, classes, dépendances, sauvegarde, source/PNG et profil CPU. La compilation native et le test en jeu restent à faire.
+## Vehicle Studio
+Choisissez véhicule et panneaux, résolvez les classes sources et appliquez couleur, motif, masques et autocollants. Dans Review / export preview, comparez le brouillon et le résultat final, notamment les UV partagés. Un PBO vérifié peut omettre une surface ou un autocollant incompatible : consultez le rapport.
 
-## Contrôle d’export véhicule, masques et enregistrement (.35)
-
-**Review / export preview…** ou **Export vehicle mod…** ouvre le contrôle 3D en lecture seule : résultat vérifié, brouillon, original, masques rouges et texture UV. Filtrez les surfaces vérifiées, bloquées ou conservées et consultez les raisons. **Resolve source classes…** permet de choisir les classes exactes du châssis et des pièces. Un tableau de textures manquant n’est reconstruit qu’à partir de références P3D originales concordantes. Les sélections partagées exigent un remplacement identique et complet. L’export des seules surfaces vérifiées est facultatif et les omissions sont inscrites dans le rapport. Le même plan vérifié sert à la prévisualisation et à l’export ; l’encodage PAA, l’éclairage et les dégâts peuvent différer.
-
-**Save vehicle project** enregistre dans le fichier courant après le premier enregistrement ; **Save as…** crée un autre fichier et l’active. Le nom et les modifications non enregistrées sont visibles, avec Ctrl+S / Ctrl+Maj+S. Le masque 3D offre des détails améliorés, un éclairage neutre, la texture originale, les arêtes, le zoom et l’isolation. Cliquez une surface UV, Maj-clic ajoute des régions de cette surface. Appliquez la sélection avant de changer de surface. Enregistrer ne modifie que les masques édités ; Annuler abandonne la session. Les collections d’équipement et leur moteur d’export restent inchangés. Test en jeu requis.
-
-## Récupération des projets véhicule et pose de logos par clic (.34)
-
-Ouvrez les fichiers .dzvehicle via Open project. La somme SHA-256 du P3D original est vérifiée, même si l’archive a été déplacée ou le titre Workshop renommé. Les doublons d’index sont ignorés ; choisissez parmi les sources vérifiées si nécessaire. **Locate original model…** permet de choisir le PBO/P3D original. Aucun modèle incompatible n’est substitué. Les réglages, masques et logos sont conservés ; une sauvegarde précède l’écrasement d’un projet migré. Choisissez un logo dans la bibliothèque ou importez-le, puis cliquez sur une surface 3D visible. Glisser pour tourner, bouton droit pour déplacer, molette pour zoomer, Échap pour annuler. **Place selected decal on 3D model** déplace un logo existant, avec confirmation sur une autre surface. La couleur d’origine d’une surface non peinte est préservée ; taille, rotation et opacité restent ajustables. Utiliser .34 ou plus récent pour le mode logo seul.
-
-## Chargement des panneaux et peinture extérieure (.33)
-
-Le correctif .33 résout les références proxy qualifiées dans l’archive du châssis, y compris les préfixes PBO manquants ou anciens. Si un modèle manque dans l’index, le PBO est vérifié directement. Aucune correspondance ambiguë n’est supposée. **Panel diagnostics** affiche et copie la cause précise. Cliquez sur **Select exterior / chassis**, puis choisissez une couleur ou une texture/motif de la bibliothèque pour les surfaces extérieures reconnues du châssis, des portes, du capot et du coffre. L’habitacle, le moteur, les vitres, feux, roues et autocollants reconnus sont exclus. Les réglages, masques et logos existants sont conservés ; les nouveaux panneaux restent d’origine. Pour exporter, utilisez **Find vehicle classes** et vérifiez les classes. Les essais sur les véhicules réels restent à effectuer.
-
-## Panneaux assemblés et ouverture directe (.32)
-
-L’atelier véhicule charge les portes, le capot et le coffre à partir des références proxy et matrices réelles du P3D. L’en-tête indique les panneaux chargés et non résolus. **Select exterior / chassis** peut inclure leurs surfaces extérieures reconnues ; peinture, motifs, logos et masques restent individuels. Utilisez **Find vehicle classes** et choisissez la classe du véhicule, puis celle du panneau actif si nécessaire. Les panneaux vérifiés sont exportés comme classes héritées indépendantes dans le même PBO ; montez-les dans DayZ ou configurez les spawnable types du serveur. Roues et proxies inconnus exclus ; vérifier positions, raccords UV et dommages en jeu. **Open project** affiche `.dzcollection` et `.dzvehicle` et ouvre directement l’atelier avec le modèle exact et les classes sauvegardées. Les anciens projets conservent leurs réglages, logos et masques ; les nouveaux panneaux restent intacts. Une sauvegarde est créée avant d’écraser un ancien projet. Un modèle absent ou modifié est refusé sans modifier le fichier.
-
-## Peinture de carrosserie et bibliothèque (.31)
-
-Utilisez d’abord **Find vehicle classes** et choisissez la variante source. **Select exterior / chassis** sélectionne les surfaces extérieures identifiables (toit, ailes, etc.), sans le moteur, l’habitacle, les vitres, les feux ni les roues identifiés. Vérifiez la surbrillance. Ctrl-clic dans la liste ou le modèle ajoute ou retire une surface ; Maj-clic dans la liste sélectionne une plage. **Select all surfaces** inclut les pièces fonctionnelles. Couleur, mode, finition, motif et réglages UV modifiés s’appliquent aux surfaces sélectionnées ; les valeurs affichées sont celles de la surface active. **Choose texture / pattern from library…** et **Choose logo from library…** permettent de parcourir les catégories, dossiers, favoris et miniatures existants sans réimportation. Logos et masques restent propres à chaque surface. Une sélection cachée partagée est exportable uniquement si toutes ses surfaces ont la même modification vérifiée ; sinon aperçu seul. Les raccords UV peuvent rester visibles. Collections, masques et moteur d’export d’équipement inchangés.
-
-## Correctif de compilation et états de vérification (.30)
-
-Le problème de compilation de l’atelier véhicule (.29) est corrigé. La vérification utilise le gris (non vérifié), le vert (validé), le bleu (information sur une affectation automatique ou un masque conservé), l’orange (avertissement) et le rouge (export bloqué dans l’aperçu). Survolez un élément ou l’état d’une texture pour connaître la raison ; filtrez les informations, avertissements et blocages séparément. Une information bleue ne nécessite pas de modification si l’aperçu est correct. Les objets, réglages, masques et l’export existants restent inchangés.
+## Export
+Dans Export settings, choisissez descriptions, classes, dépendances, types.xml, détails, collages, sauvegarde, sources PBO, PNG, économie, pièces de véhicules, ZIP Workshop, versions et signature. Collection names and PBO filenames permet de renommer la collection ou le fichier ; inventory.pbo est le nom d’inventaire par défaut. Les identités internes et classes restent inchangées.
 
 
-## Atelier de peinture automobile (.29)
+```bash
+distrobox enter dayz-dev
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel 4
+./build/DayZRetextureStudio
+```
 
-Sélectionnez un P3D de véhicule, puis **Modèle / emplacement de texture → Atelier de peinture automobile…** ou **Menu**. Recherchez les classes et choisissez la classe source avant de modifier. Cliquez sur la surface ou choisissez-la dans la liste ; faites glisser pour tourner. Teinte du matériau et finitions mate, satinée ou brillante expérimentales ; en mode UV, importez des motifs, ajustez-les, ajoutez des logos en 3D et utilisez les masques de protection au pinceau ou par sélection intelligente avec Maj-clic. Enregistrez ou dupliquez un projet `.dzvehicle` séparé. Export PNG/PAA ou PBO non signé pour les remplacements vérifiés uniquement. Les projets, masques et exportations d’équipement restent inchangés. Le rendu matériau est approximatif ; assemblage des pièces détachables et variantes endommagées restent à compléter. Les dégâts peuvent rétablir les matériaux d’origine. Testez dans DayZ.
-## Affectation de la texture principale (.28)
-
-Sur les armes et accessoires à plusieurs textures, un masque de protection enregistré ne constitue pas automatiquement une affectation de peinture. Si une texture principale correspond de façon unique au modèle, les autres masques et réglages sont conservés mais inactifs. Le choix Retexture explicite permet d’ajouter d’autres textures. Sans texture principale certaine, les modifications individuelles ou une affectation unique sont utilisées ; les seuls masques ambigus nécessitent confirmation avant export. Activez l’édition explicite puis **Retexturer uniquement la texture sélectionnée** : une sélection exclusive réversible est enregistrée sans supprimer les choix antérieurs. Revenez à Automatique, aux textures attribuées ou à toutes les textures configurées pour restaurer la portée. Le filtre d’affectation affiche les objets déjà revus. Aperçu et export utilisent la même logique ; empaquetage et éclairage en jeu restent distincts. Sauvegardez votre projet avant le test.
-
-## Correspondance des textures et récupération des masques (.27)
-
-La revue et l’export utilisent les mêmes affectations par objet, chemins PAA complets et priorités de masque. Pour une arme ou un accessoire à plusieurs textures avec une seule affectation identifiable, les textures non affectées restent originales. Sans affectation ou avec plusieurs, le comportement précédent est conservé; une absence est signalée. Activez les modifications explicites pour choisir uniquement les textures affectées ou toutes les textures configurées. Confirmez et enregistrez le projet; les données existantes restent intactes. Les masques intégrés ont priorité sur les brouillons locaux, masques UV compatibles et masques du fichier original. **Embed recovered mask** permet d’intégrer un masque local vérifié sans remplacer un masque existant. Un masque absent ne peut pas être recréé automatiquement. Si l’export ne peut pas être vérifié, l’aperçu final affiche le modèle original avec un avertissement. Le rendu avant encodage PAA ne garantit ni l’empaquetage ni l’éclairage en jeu. Sauvegardez le projet et les dossiers locaux de masques avant le test.
-
-## Vérification collection et export (.26)
-
-Ouvrez **Collection Wizard → 05 Export → Vérifier la collection / aperçu export…**. Sélectionnez un objet dans la liste filtrable. Faites pivoter, déplacer et zoomer le modèle 3D ; choisissez l’aperçu avant export, le modèle original, le masque de protection rouge, la texture UV ou la comparaison de variantes côte à côte. Le cyan indique la surface PAA sélectionnée. L’inspecteur affiche l’original, les masques manuels, automatiques ou désactivés et les avertissements, ainsi que le chemin et le motif. Les filtres et compteurs concernent uniquement les objets vérifiés dans cette session ; chargement à la demande. Lecture seule par défaut. Pour modifier un slot, activez explicitement la modification, confirmez puis enregistrez le projet. La consultation ne modifie ni masques, ni réglages, ni moteur d’export. L’aperçu précède l’encodage PAA ; il ne valide pas le rendu en jeu ni l’export. Les correspondances incertaines sont signalées ; Export Mod conserve sa validation.
-
-**0.9.9.9.40 Alpha | 23 décembre 2026**
-
-Ce manuel couvre les principaux processus. Pour les détails de tous les contrôles et la compatibilité historique, consultez le [manuel anglais complet](USER_MANUAL.md). Utilisez uniquement des ressources DayZ/Workshop dont vous avez l’autorisation.
-
-## 1. Installation et langues
-**Windows 10/11 x64 :** Téléchargez le ZIP portable depuis les [versions officielles](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases). Décompressez le ZIP entier dans un dossier local accessible en écriture, puis lancez `Run-DayZRetextureStudio.cmd`. Conservez ensemble EXE, DLL, plugins, Python intégré et `odol_helper`. Vérifiez le téléchargement et sauvegardez vos projets avant les tests.
-Paramètres / Langue propose anglais, allemand, français, espagnol, russe et chinois traditionnel. Le choix persiste. Les identifiants, fichiers et valeurs de projet ne sont pas traduits. Les messages non catalogués peuvent rester en anglais.
-
-## 2. Bibliothèque et audit
-Détectez Steam, ajoutez les dossiers nécessaires ou relancez l’analyse. Filtrez par source, catégorie et extension *.p3d. Les fichiers du jeu ne sont pas modifiés. Un modèle peut contenir plusieurs slots couleur et matériaux.
-L’audit en arrière-plan vérifie les modèles sélectionnés, les 25 suivants ou tous les résultats. Consultez les icônes, infobulles, rapports, annulation et reprise. Après une nouvelle indexation, réauditez les résultats conservés. Un modèle visible n’est pas forcément compatible avec l’export de mod.
-
-## 3. Modèles, variantes sources et UV
-Choisissez le slot couleur correct et une classe source dont l’association de textures est vérifiée. Préférez une variante unie CB/RG pour réduire le motif résiduel. Le choix de source d’aperçu est distinct de celui d’export dans l’onglet 03. Inspectez les UV, le modèle et les matériaux. Les textures fonctionnelles (ex. éclairage) restent protégées.
-
-## 4. Bibliothèque de ressources
-Cinq catégories : motifs, textures, masques, décalcomanies, matériaux. Importez les images, organisez les dossiers, déplacez plusieurs ressources entre catégories, recherchez et utilisez les favoris et tailles de vignettes. Les motifs répétables utilisent le mode mosaïque ; les panneaux/logos utilisent l’ajustement entier ou le remplissage. Les masques doivent correspondre à la taille UV. Les cartes normales/ambiantes sont réservées à l’aperçu.
-
-## 5. Retexturation
-Choisissez le mode intelligent, remplacement intégral, teinte d’origine, matériau ou préservation du tissu. Réglez taille, rotation, décalages, intensité, luminosité, contraste, saturation, tissu et coutures, protection des détails sombres, suppression du motif d’origine. Une modification d’ajustement peut activer automatiquement le mode compatible ; les anciens préréglages enregistrés ne sont pas changés rétroactivement.
-Retournez horizontalement/verticalement ou pivotez pour corriger les écussons et panneaux ; vérifiez les UV partagés. Les modes PBR/triplanaires, éclairages et scènes ne sont pas intégrés dans le PAA exporté.
-
-## 6. Masques et couleurs de composants
-
-**Navigation souris (.18) :** Clic gauche démarre une sélection ; Maj+clic ajoute des surfaces au même aperçu cyan. Glisser à gauche (avec ou sans Maj) tourne ; à droite déplace ; la molette zoome. Modifier l’angle ou le mode recalcule toutes les sélections. Désactivez l’isolation pour sélectionner les zones masquées. Appliquez une fois la sélection, puis enregistrez. Outils classiques inchangés.
-
-**Détails 3D améliorés (.18) :** Affiche la texture originale, les cartes normales et ambiantes disponibles, les ombres éclaircies et le masque translucide. Éclairage neutre et texture originale restent disponibles. Zoom sous le curseur jusqu’à 12× ; Ajuster le modèle réinitialise la vue. Affichez les arêtes ; Surface fine respecte angle et coutures UV, Triangle unique sélectionne les faces exactes. Pour les détails intégrés aux textures, utilisez Pinceau / gomme en 3D ou UV. Maillage, cartes et export inchangés. **Enregistrer le projet** à côté d’Ouvrir, dans Menu ou Ctrl+S enregistre d’abord les modifications vérifiées puis le fichier existant ou demande un nom.
-
-**Masquage 3D intelligent avancé (.15):** Dans Protection → Edit component protection mask…, choisissez le masquage 3D intelligent avancé ou le masquage UV classique. Chargez le modèle et la texture couleur active. L’éclairage neutre révèle les surfaces sombres. Cliquez sur la géométrie : sélection par angle, géométrie connectée, îlot UV ou matériau entier. Le cyan montre la sélection en attente ; le rouge indique la protection. Isolez la sélection, ajustez les bords UV, ajoutez, soustrayez ou remplacez, puis Appliquer la sélection et Enregistrer. Les deux éditeurs partagent le même masque et l’historique. Les UV partagés peuvent affecter plusieurs surfaces ; les triangles UV hors limites ou dégénérés sont ignorés.
-
-Ouvrez l’éditeur de protection ; rouge = protégé. Peignez ou utilisez gomme, lasso libre/polygonal, pipette et annulation. UV à gauche, contrôles défilants à droite. Molette pour zoom, clic droit glissé pour déplacer, Maj+clic gauche glissé pour orbiter.
-La tolérance couleur et luminosité sont indépendantes ; choisissez texture entière ou composant connexe, portée et extension des bords. Ajouter/soustraire/remplacer/inverser le masque. Vérifiez les deux faces en cas d’UV partagé.
-Couleur/détail du composant : original, noir proche #171717, couleur personnalisée ou accord au motif. Activez la préservation de la texture pour conserver coutures et plis. Contrôlez intensité, détail, tissu fin et détails sombres. Comparez masque rouge, aspect du composant et texture originale ; enregistrez et appliquez.
-
-## 7. Décalcomanies indépendantes
-Ajoutez des PNG transparents ou des images de la bibliothèque au slot couleur sélectionné. Nommez les calques (poitrine, manche, dos), placez-les sur UV ou modèle 3D. Ajustez position, taille, angle, opacité, mixage et ordre de composition. Les poignées redimensionnent proportionnellement. Dupliquez ou inversez le visuel pour une autre manche ; les UV partagés peuvent répéter le logo. Enregistrez l’élément et le projet. Les calques sont intégrés dans la texture couleur, pas dans un RVMAT séparé.
-
-## 8. Préréglages et stockage
-.dzpreset : réglages de texture réutilisables. .dzcollection : projet mod avec variantes, modèles, réglages par UV, gameplay et illustrations. Le format binaire utilise des PNG dédupliqués, écritures atomiques et cache disque ; pas de limite fixe de 1 Go, mais mémoire et espace restent nécessaires. Un projet JSON historique est lisible ; le premier enregistrement garde .legacy.dzcollection. Les versions anciennes ne lisent pas le nouveau format.
-L’export PNG/TGA/PAA isolé ne crée pas de mod. Gardez les sauvegardes.
-
-## 9. Assistant de collection
-
-**Grandes variantes et renommage sûr (.20) :** Dans l’assistant, onglet 05, sélectionnez le duplicata puis **Renommer la variante sélectionnée…**. Ou chargez-le, changez le nom et enregistrez la variante. Les modèles, masques, sources, réglages et paramètres de jeu restent intacts. Le nom de texture appliqué est indépendant. Un nom existant est refusé. Pour créer une nouvelle variante, utilisez Dupliquer ou Ajouter à la collection. L’import d’images et la préparation des masques des nouveaux éléments s’effectuent en arrière-plan avec progression. Enregistrez le projet après chaque modification ; testez sur une copie.
-
-**Collections sécurisées (.19) :** clic droit → ajouter à la variante active, à une autre variante, à toutes (confirmation), ou créer une variante. Les modèles, réglages, sources, graphismes, gameplay et masques intégrés existants sont conservés ; les doublons sont ignorés. Les nouveaux modèles utilisent le préréglage de la variante cible. Les nouveaux masques sont isolés et intégrés pour les UV vérifiés ; si la source diffère, éditer et enregistrer le nouvel élément dans Studio. Choisir la variante active dans Menu ou l’assistant. Ctrl+S enregistre, Enregistrer sous crée une copie. Avant chaque remplacement, l’ancienne version complète est conservée dans `<nom>.dzcollection.history` (Menu → Historique du projet). Aucun historique n’est supprimé automatiquement ; en cas d’échec de sauvegarde, le fichier original reste intact. La file d’attente reste disponible après fermeture de l’assistant. Valider les brouillons et confirmer les suppressions.
-
-1. Configuration : nom du mod, identifiant, préfixe de classe, auteur, version, dossier.
-2. Équipement : rechercher, ajouter, retirer et réordonner les modèles ; sélectionner plusieurs lignes. Charger une variante enregistrée avant d’éditer un modèle.
-3. Réglages : motif, nom de variante, classe source et réglages individuels de slot ; les masques et sources sont propres aux UV.
-4. Gameplay : HP, isolation, largeur/hauteur inventaire. 0 ou Original hérite de la source. Les propriétés cochées peuvent être appliquées à tout le groupe. Animaux et infectés utilisent des profils vérifiés ; préférences non supportées restent enregistrées sans override. Véhicules informatifs.
-5. Collection/export : enregistrer, dupliquer, réordonner, prévisualiser. Copier les réglages actuels vers le slot sélectionné, artwork facultatif, sans remplacer masque ni classe source. Duplication permet de conserver/remplacer/retirer les logos nommés et la base séparément.
-
-## 10. Export et validation
-
-**Export par texture (.23) :** Dans l’assistant, onglet 05 Export, ouvrez l’aperçu d’un équipement. Les PAA avec masque UV enregistré sont signalées et privilégiées. Choisissez Automatique, Retexturer ou Conserver l’original. Conserver les autres emplacements non attribués ne supprime aucun réglage ni masque enregistré. Enregistrez le projet. Les références non attribuées absentes de la configuration ne sont conservées automatiquement que si la classe exportée est vérifiée ; un emplacement ambigu ou explicitement modifié mais non vérifié bloque encore le modèle. Le cache partagé réutilise sources, masques automatiques, analyses et PAA identiques. Le rapport détaille les durées par phase.
-
-
-**Compatibilité et RAM (.22) :** La RAM Linux disponible est lue depuis procfs et affichée dans le rapport. Les textures originales décodées sont réutilisées entre modèles uniquement si le membre d’archive est identique et non ambigu. Une texture dont l’absence des tableaux de sélection vérifiés est prouvée conserve son chemin original. Une configuration ambiguë/incomplète ou des modifications enregistrées sur un emplacement non modifiable bloquent toujours le modèle ; au moins une texture vérifiée doit être exportée. Les masques enregistrés sont conservés lors d’un changement de réglages ; le rapport distingue les masques manuels, vides/désactivés, automatiques et obligatoires manquants. La catégorie vanilla weapons est utilisée pour les accessoires d’armes vérifiés et CfgMagazines.
-
-**Exportation accélérée (.21) :** Dans Export Mod, sélectionnez le profil de performances (par défaut celui des réglages). Léger : un worker et jusqu’à 128 Mio de cache ; Équilibré : environ la moitié des CPU logiques (12 maximum), jusqu’à 1 Gio ; Haute qualité : tous sauf un (32 maximum), jusqu’à 6 Gio. Le cache est limité à un tiers de la RAM disponible après une réserve de 512 Mio. Résolution, masques, encodage PAA et validation restent identiques. Index de configuration, textures originales et métadonnées réutilisés ; le rapport indique les workers, le cache et les durées. Photos, disque et emballage PBO restent des phases distinctes.
-Préfixe ASCII lettres/chiffres/underscore sans chiffre initial. Choisissez les options de documentation, usage Central Economy et sauvegarde. Conservez au besoin les PNG finaux avant PAA et la source dépaquetée. Les familles vérifiées sont empaquetées dans @ModName/Addons ; les exclus restent dans le projet et Extras/Export_Report.txt. Vérifiez textures PAA, config.cpp, types.xml, noms de classes, dépendances, collages, PBO et rapport. Comparez les hachages pixels UV si disponibles. Testez dans DayZ avec les dépendances.
-
-## 11. Espace Studio et dépannage
-Thèmes clair/sombre/système : géométrie cohérente, barre de commandes avec débordement, outils de scène, arrière-plan, éclairage et caméra. Si un aperçu ne correspond pas à l’export, vérifiez le mode UV, la classe source, le slot, le masque, les réglages sauvegardés et le rapport. Si le projet est volumineux, vérifiez le disque et la mémoire. Sur Windows, extrayez tout et mettez les pilotes à jour.
-Le filtre de triangles auxiliaires ODOL de .12 ne modifie que l’aperçu. Comparaison possible avec DAYZ_STUDIO_SHOW_HELPER_FACES=1. Le modèle réel Mountain Backpack doit encore être vérifié.
-## 12. Checklist
-Sauvegardez la collection, vérifiez chaque slot, variante source et logo, lancez l’audit, vérifiez le rapport puis testez dans le jeu. Ne distribuez que du contenu autorisé. Cette version alpha exige une validation sur machine réelle.
+## Référence et dépannage
+Enregistrez modules et projet principal avant l’export. Close project depuis Home permet d’enregistrer, abandonner ou annuler sans supprimer les fichiers. .dzcollection, .dzitems et .dzvehiclecollection restent compatibles. Un préfixe principal vide conserve les anciens préfixes ; le nom de variante distingue les apparences. Le nom du PBO ne change ni classes ni emplacements.
+Pour réparer une famille, ouvrez l’avertissement depuis Review & export, sélectionnez le représentant puis appliquez tous les paramètres. Pour une icône manquante, ouvrez l’emplacement précis, choisissez une icône installée et enregistrez. Une apparence liée exige une classe générée valide ; retirez le lien avant de supprimer l’apparence. Les positions personnalisées ne sont que des aperçus ; aucune nouvelle géométrie n’est créée.
+Contrôlez classes, dépendances, Extras/Validation_Summary.json et Release_Manifest.json. Si un module échoue, rien n’est publié ; les mods existants ne sont jamais écrasés. Examinez les omissions des sous-ensembles vérifiés et les brouillons cfgspawnabletypes.xml avant fusion. Testez en jeu. La signature est locale ; ne partagez jamais la clé privée.
